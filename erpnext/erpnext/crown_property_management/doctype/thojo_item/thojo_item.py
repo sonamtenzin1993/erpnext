@@ -15,9 +15,6 @@ class ThojoItem(Document):
 		from frappe.types import DF
 
 		amended_from: DF.Link | None
-		parent: DF.Data
-		parentfield: DF.Data
-		parenttype: DF.Data
 		thojo_item: DF.Data
 	# end: auto-generated types
 	pass
