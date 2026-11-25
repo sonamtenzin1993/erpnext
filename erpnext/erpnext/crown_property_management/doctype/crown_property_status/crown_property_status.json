@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-11-24 11:26:42.997783",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_2bzw",
+  "amended_from",
+  "crown_property_id",
+  "plot_status",
+  "land_user_type",
+  "plot_location",
+  "lhakhang_thram",
+  "field_observation",
+  "thojo",
+  "lease",
+  "building",
+  "attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_2bzw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Crown Property Status",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "plot_status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Plot Status",
+   "options": "Plot Status"
+  },
+  {
+   "fieldname": "crown_property_id",
+   "fieldtype": "Link",
+   "label": "Crown property ID",
+   "options": "Crown  Property Registration",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plot_location",
+   "fieldtype": "Data",
+   "label": "Plot Location"
+  },
+  {
+   "fieldname": "lhakhang_thram",
+   "fieldtype": "Table",
+   "label": "Lhakhang Thram",
+   "options": "Lhakhang Thram"
+  },
+  {
+   "fieldname": "land_user_type",
+   "fieldtype": "Link",
+   "label": "Land User Type",
+   "options": "Land User Type"
+  },
+  {
+   "fieldname": "field_observation",
+   "fieldtype": "Text Editor",
+   "label": "Field Observation"
+  },
+  {
+   "fieldname": "thojo",
+   "fieldtype": "Table",
+   "label": "Thojo",
+   "options": "Thojo"
+  },
+  {
+   "fieldname": "lease",
+   "fieldtype": "Table",
+   "label": "Lease",
+   "options": "Lease"
+  },
+  {
+   "fieldname": "building",
+   "fieldtype": "Table",
+   "label": "Building",
+   "options": "Building"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:34:14.699272",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Crown Property Status",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

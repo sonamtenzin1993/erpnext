@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-11-25 09:21:09.239773",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "thojo_lessee",
+  "thojo_cid",
+  "thojo_contact",
+  "thojo_item",
+  "thojo_unit",
+  "thojo_quantity",
+  "thojo_collector_name",
+  "thojo_status",
+  "thojo_usage"
+ ],
+ "fields": [
+  {
+   "fieldname": "thojo_lessee",
+   "fieldtype": "Data",
+   "label": "Thojo Lessee"
+  },
+  {
+   "fieldname": "thojo_cid",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Thojo CID"
+  },
+  {
+   "fieldname": "thojo_contact",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Thojo Contact"
+  },
+  {
+   "fieldname": "thojo_item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Thojo Item",
+   "options": "Thojo Item"
+  },
+  {
+   "fieldname": "thojo_unit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Thojo Unit",
+   "options": "Thojo Unit"
+  },
+  {
+   "fieldname": "thojo_quantity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Thojo Quantity",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "thojo_usage",
+   "fieldtype": "Long Text",
+   "in_list_view": 1,
+   "label": "Thojo Usage"
+  },
+  {
+   "fieldname": "thojo_collector_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Thojo collector Name"
+  },
+  {
+   "fieldname": "thojo_status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Thojo Status",
+   "options": "Thojo Status"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:47:00.547489",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Thojo",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

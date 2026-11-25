@@ -1,0 +1,154 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:CR-{plot_id}",
+ "creation": "2026-11-23 16:24:31.282612",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_7ffd",
+  "amended_from",
+  "owner_name",
+  "dzongkhag",
+  "gewog_or_thromde",
+  "thram_no",
+  "plot_id",
+  "area",
+  "area_unit",
+  "ownership_type",
+  "land_type_or_pricient",
+  "plot_category",
+  "location_type",
+  "plot_history",
+  "geo_coordinate"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_7ffd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Crown  Property Registration",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "plot_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Plot ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owner Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dzongkhag",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Dzongkhag",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gewog_or_thromde",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Gewog/Thromde",
+   "reqd": 1
+  },
+  {
+   "fieldname": "thram_no",
+   "fieldtype": "Int",
+   "label": "Thram No",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Area",
+   "reqd": 1
+  },
+  {
+   "fieldname": "area_unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Area Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ownership_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ownership Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plot_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plot Category"
+  },
+  {
+   "fieldname": "plot_history",
+   "fieldtype": "Text Editor",
+   "in_list_view": 1,
+   "label": "Plot History"
+  },
+  {
+   "fieldname": "land_type_or_pricient",
+   "fieldtype": "Data",
+   "label": "Land Type/Precinct"
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Data",
+   "label": "Location Type"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "geo_coordinate",
+   "fieldtype": "Table",
+   "label": "Geo Coordinate",
+   "options": "Geo Coordinate"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:24:31.167053",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Crown  Property Registration",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

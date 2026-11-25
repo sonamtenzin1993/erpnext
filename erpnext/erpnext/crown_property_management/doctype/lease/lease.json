@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2026-11-25 09:40:19.334345",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_n182",
+  "amended_from",
+  "lesee_cid",
+  "lesse_contact_no",
+  "lessee",
+  "lease_amount",
+  "lease_start_date",
+  "lease_end_date",
+  "frequency",
+  "lease_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_n182",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Lease",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "lesee_cid",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lessee CID"
+  },
+  {
+   "fieldname": "lesse_contact_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lesse Contact No"
+  },
+  {
+   "fieldname": "lessee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lessee"
+  },
+  {
+   "fieldname": "lease_amount",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lease Amount"
+  },
+  {
+   "fieldname": "lease_start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Lease Start Date"
+  },
+  {
+   "fieldname": "lease_end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Lease End Date"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Frequency",
+   "options": "Frequency"
+  },
+  {
+   "fieldname": "lease_status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Lease Status",
+   "options": "Thojo Status"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:36:46.901170",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Lease",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

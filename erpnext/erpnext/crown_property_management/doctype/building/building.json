@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-11-25 10:15:51.000463",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_mfri",
+  "amended_from",
+  "rental",
+  "building_type",
+  "building_storied",
+  "flat_no",
+  "tenant_name",
+  "tenant__cid",
+  "tenant_no",
+  "rental_amount",
+  "fequency",
+  "rental_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_mfri",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Building",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "rental",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Rental",
+   "options": "Rental Type"
+  },
+  {
+   "fieldname": "building_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Building Type",
+   "options": "Building Type"
+  },
+  {
+   "fieldname": "building_storied",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Building Storied",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "flat_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Flat No"
+  },
+  {
+   "fieldname": "tenant_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tenant Name"
+  },
+  {
+   "fieldname": "tenant__cid",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tenant  CID"
+  },
+  {
+   "fieldname": "tenant_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tenant No"
+  },
+  {
+   "fieldname": "rental_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rental Amount"
+  },
+  {
+   "fieldname": "rental_status",
+   "fieldtype": "Link",
+   "label": "Rental Status",
+   "options": "Thojo Status"
+  },
+  {
+   "fieldname": "fequency",
+   "fieldtype": "Link",
+   "label": "Fequency",
+   "options": "Frequency"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:41:51.103267",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Building",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
