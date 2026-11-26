@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-11-26 11:53:55.741865",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "field_observation_section",
+  "field_observation",
+  "field_observation_date",
+  "attachment",
+  "monitoring_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "field_observation",
+   "fieldtype": "Text Editor",
+   "in_list_view": 1,
+   "label": "Field Observation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_observation_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Field Observation Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monitoring_status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Monitoring Status",
+   "options": "Monitoring Status",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_observation_section",
+   "fieldtype": "Section Break",
+   "label": "Field Observation"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-26 12:11:08.521708",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Field  Observation",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

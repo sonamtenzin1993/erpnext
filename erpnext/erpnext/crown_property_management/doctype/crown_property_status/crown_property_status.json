@@ -12,11 +12,10 @@
   "land_user_type",
   "plot_location",
   "lhakhang_thram",
-  "field_observation",
   "thojo",
   "lease",
   "building",
-  "attachment"
+  "field_observation"
  ],
  "fields": [
   {
@@ -66,8 +65,9 @@
   },
   {
    "fieldname": "field_observation",
-   "fieldtype": "Text Editor",
-   "label": "Field Observation"
+   "fieldtype": "Table",
+   "label": "Field Observation",
+   "options": "Field  Observation"
   },
   {
    "fieldname": "thojo",
@@ -86,17 +86,12 @@
    "fieldtype": "Table",
    "label": "Building",
    "options": "Building"
-  },
-  {
-   "fieldname": "attachment",
-   "fieldtype": "Attach",
-   "label": "Attachment"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-25 12:34:14.699272",
+ "modified": "2026-11-26 12:09:26.425979",
  "modified_by": "Administrator",
  "module": "Crown Property Management",
  "name": "Crown Property Status",
