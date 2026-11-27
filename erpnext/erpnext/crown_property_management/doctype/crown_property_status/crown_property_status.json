@@ -52,6 +52,7 @@
    "label": "Plot Location"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "lhakhang_thram",
    "fieldtype": "Table",
    "label": "Lhakhang Thram",
@@ -64,24 +65,28 @@
    "options": "Land User Type"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "field_observation",
    "fieldtype": "Table",
    "label": "Field Observation",
    "options": "Field  Observation"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "thojo",
    "fieldtype": "Table",
    "label": "Thojo",
    "options": "Thojo"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "lease",
    "fieldtype": "Table",
    "label": "Lease",
    "options": "Lease"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "building",
    "fieldtype": "Table",
    "label": "Building",
@@ -91,7 +96,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-26 12:09:26.425979",
+ "modified": "2026-11-27 10:53:16.654284",
  "modified_by": "Administrator",
  "module": "Crown Property Management",
  "name": "Crown Property Status",

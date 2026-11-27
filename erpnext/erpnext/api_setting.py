@@ -2,6 +2,8 @@ import frappe
 import requests
 from dotenv import load_dotenv
 import os
+from pathlib import Path
+
 
 def generate_token():
     load_dotenv()
@@ -801,3 +803,89 @@ def get_recognition_by_cid(cid=None):
     )
 
     return result
+
+
+import frappe
+import os
+from pathlib import Path
+
+
+@frappe.whitelist()
+def get_google_maps_api_key():
+
+    # Require login
+    if frappe.session.user == "Guest":
+        frappe.throw(
+            "Login is required to access the Google Maps API key.",
+            frappe.PermissionError
+        )
+
+    # Get the current site directory safely
+    site_path = Path(frappe.get_site_path()).resolve()
+
+    # Find bench .env file without assuming parent directory depth
+    search_paths = [
+        site_path,
+        *site_path.parents,
+        Path.cwd().resolve(),
+    ]
+
+    env_file = None
+
+    for directory in search_paths:
+        candidate = directory / ".env"
+
+        if candidate.is_file():
+            env_file = candidate
+            break
+
+    if not env_file:
+        frappe.log_error(
+            "Google Maps API configuration .env file not found.",
+            "Google Maps API Configuration"
+        )
+
+        frappe.throw(
+            "Google Maps API configuration file could not be found."
+        )
+
+    # Read API key
+    api_key = None
+
+    try:
+        with open(env_file, "r", encoding="utf-8") as file:
+
+            for line in file:
+
+                line = line.strip()
+
+                if not line or line.startswith("#"):
+                    continue
+
+                if line.startswith("GOOGLE_MAPS_API_KEY="):
+
+                    api_key = line.split("=", 1)[1].strip()
+
+                    # Remove surrounding quotes
+                    api_key = api_key.strip('"').strip("'")
+
+                    break
+
+    except Exception:
+
+        frappe.log_error(
+            frappe.get_traceback(),
+            "Google Maps API Key Read Error"
+        )
+
+        frappe.throw(
+            "Unable to read Google Maps API configuration."
+        )
+
+    if not api_key:
+
+        frappe.throw(
+            "GOOGLE_MAPS_API_KEY is missing from the .env file."
+        )
+
+    return api_key
