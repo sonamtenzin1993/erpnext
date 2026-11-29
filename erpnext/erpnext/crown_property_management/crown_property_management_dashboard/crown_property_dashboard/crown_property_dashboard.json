@@ -1,0 +1,49 @@
+{
+ "cards": [
+  {
+   "card": "Total Plots"
+  },
+  {
+   "card": "Urban (sq.ft)"
+  },
+  {
+   "card": "Rural (Acre)"
+  },
+  {
+   "card": "Total Revenue"
+  }
+ ],
+ "charts": [
+  {
+   "width": "Half"
+  },
+  {
+   "chart": "Land Use",
+   "width": "Half"
+  },
+  {
+   "chart": "Dzongkhag",
+   "width": "Half"
+  },
+  {
+   "chart": "Plot Category",
+   "width": "Half"
+  },
+  {
+   "chart": "Revenue By Land Usage",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-11-27 15:20:28.347046",
+ "dashboard_name": "Crown Property Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-11-29 17:50:33.875982",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Crown Property Dashboard",
+ "owner": "Administrator"
+}

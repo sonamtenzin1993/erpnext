@@ -1,0 +1,23 @@
+{
+ "creation": "2026-11-27 17:35:01.987497",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{\"location_type\":\"Rural\"}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Rural (Acre)",
+ "modified": "2026-11-27 17:35:09.995014",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Rural (Acre)",
+ "owner": "Administrator",
+ "report_field": "count_value",
+ "report_function": "Sum",
+ "report_name": "Crown Property Master",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}

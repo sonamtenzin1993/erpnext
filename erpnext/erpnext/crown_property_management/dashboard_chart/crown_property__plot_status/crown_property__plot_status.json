@@ -1,0 +1,33 @@
+{
+ "chart_name": "Crown Property  Plot Status",
+ "chart_type": "Report",
+ "creation": "2026-11-29 11:21:16.624790",
+ "custom_options": "{\n \"clickAction\": {\n        \"type\": \"report\",\n        \"report\": \"Crown Property Status Master Report\",\n        \"field\": \"plot_status\"\n    }\n}",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{}",
+ "group_by_type": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "modified": "2026-11-29 11:24:26.513578",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Crown Property  Plot Status",
+ "number_of_groups": 0,
+ "owner": "Administrator",
+ "report_name": "Crown Property Status Master Report",
+ "roles": [],
+ "time_interval": "Yearly",
+ "timeseries": 0,
+ "timespan": "Last Year",
+ "type": "Donut",
+ "use_report_chart": 0,
+ "x_field": "plot_status",
+ "y_axis": [
+  {
+   "y_field": "count_value"
+  }
+ ]
+}

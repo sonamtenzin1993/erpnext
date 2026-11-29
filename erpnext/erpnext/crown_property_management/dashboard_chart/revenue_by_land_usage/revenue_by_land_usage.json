@@ -1,0 +1,33 @@
+{
+ "chart_name": "Revenue By Land Usage",
+ "chart_type": "Report",
+ "creation": "2026-11-29 17:48:38.707573",
+ "custom_options": "{\n \"clickAction\": {\n        \"type\": \"report\",\n        \"report\": \"Crown Property Revenue Generation\",\n        \"field\": \"plot_status\"\n    }\n}",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{}",
+ "group_by_type": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "modified": "2026-11-29 17:50:33.840257",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Revenue By Land Usage",
+ "number_of_groups": 0,
+ "owner": "Administrator",
+ "report_name": "Crown Property Revenue Generation",
+ "roles": [],
+ "time_interval": "Yearly",
+ "timeseries": 0,
+ "timespan": "Last Year",
+ "type": "Donut",
+ "use_report_chart": 0,
+ "x_field": "plot_status",
+ "y_axis": [
+  {
+   "y_field": "income"
+  }
+ ]
+}

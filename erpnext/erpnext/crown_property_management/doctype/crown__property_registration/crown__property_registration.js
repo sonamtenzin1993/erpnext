@@ -3243,116 +3243,134 @@ function initMap() {
     // NUMBERED MARKERS
     // ====================================================
 
-    points.forEach(
-        function (point, index) {
+    // points.forEach(
+    //     function (point, index) {
+
+    //         const position = {
+
+    //             lat: Number(point.lat),
+
+    //             lng: Number(point.lng)
+
+    //         };
+
+    //         bounds.extend(position);
+
+    //         polygon_path.push(position);
+
+    //         const marker =
+    //             new google.maps.Marker({
+
+    //                 position: position,
+
+    //                 map: map,
+
+    //                 title:
+    //                     "Boundary Point " +
+    //                     (index + 1),
+
+    //                 label: {
+
+    //                     text: String(index + 1),
+
+    //                     color: "#FFFFFF",
+
+    //                     fontWeight: "bold",
+
+    //                     fontSize: "13px"
+
+    //                 },
+
+    //                 icon: {
+
+    //                     path:
+    //                         google.maps.SymbolPath.CIRCLE,
+
+    //                     scale: 8,
+
+    //                     fillColor: "#EA4335",
+
+    //                     fillOpacity: 1,
+
+    //                     strokeColor: "#FFFFFF",
+
+    //                     strokeWeight: 2
+
+    //                 }
+
+    //             });
+
+
+    //         // --------------------------------------------
+    //         // MARKER CLICK
+    //         // --------------------------------------------
+
+    //         marker.addListener(
+    //             "click",
+    //             function () {
+
+    //                 const content =
+
+    //                     "<div class='map-info'>" +
+
+    //                     "<h3>Boundary Point " +
+    //                     (index + 1) +
+    //                     "</h3>" +
+
+    //                     "<strong>Plot ID:</strong> " +
+    //                     escapeHTML(LAND_DATA.plot_id) +
+
+    //                     "<br><strong>Document:</strong> " +
+    //                     escapeHTML(LAND_DATA.docname) +
+
+    //                     "<br><strong>Latitude:</strong> " +
+    //                     position.lat.toFixed(8) +
+
+    //                     "<br><strong>Longitude:</strong> " +
+    //                     position.lng.toFixed(8) +
+
+    //                     "<br><strong>Northing:</strong> " +
+    //                     escapeHTML(point.northing) +
+
+    //                     "<br><strong>Easting:</strong> " +
+    //                     escapeHTML(point.easting) +
+
+    //                     "</div>";
+
+    //                 info_window.setContent(content);
+
+    //                 info_window.open({
+
+    //                     map: map,
+
+    //                     anchor: marker
+
+    //                 });
+
+    //             }
+    //         );
+
+    //     }
+    // );
+
+    // ====================================================
+// BOUNDARY POINTS — NO MARKERS
+// ====================================================
+
+        points.forEach(function (point) {
 
             const position = {
-
                 lat: Number(point.lat),
-
                 lng: Number(point.lng)
-
             };
 
-            bounds.extend(position);
-
+            // Add coordinate to boundary
             polygon_path.push(position);
 
-            const marker =
-                new google.maps.Marker({
+            // Fit map to boundary
+            bounds.extend(position);
 
-                    position: position,
-
-                    map: map,
-
-                    title:
-                        "Boundary Point " +
-                        (index + 1),
-
-                    label: {
-
-                        text: String(index + 1),
-
-                        color: "#FFFFFF",
-
-                        fontWeight: "bold",
-
-                        fontSize: "13px"
-
-                    },
-
-                    icon: {
-
-                        path:
-                            google.maps.SymbolPath.CIRCLE,
-
-                        scale: 8,
-
-                        fillColor: "#EA4335",
-
-                        fillOpacity: 1,
-
-                        strokeColor: "#FFFFFF",
-
-                        strokeWeight: 2
-
-                    }
-
-                });
-
-
-            // --------------------------------------------
-            // MARKER CLICK
-            // --------------------------------------------
-
-            marker.addListener(
-                "click",
-                function () {
-
-                    const content =
-
-                        "<div class='map-info'>" +
-
-                        "<h3>Boundary Point " +
-                        (index + 1) +
-                        "</h3>" +
-
-                        "<strong>Plot ID:</strong> " +
-                        escapeHTML(LAND_DATA.plot_id) +
-
-                        "<br><strong>Document:</strong> " +
-                        escapeHTML(LAND_DATA.docname) +
-
-                        "<br><strong>Latitude:</strong> " +
-                        position.lat.toFixed(8) +
-
-                        "<br><strong>Longitude:</strong> " +
-                        position.lng.toFixed(8) +
-
-                        "<br><strong>Northing:</strong> " +
-                        escapeHTML(point.northing) +
-
-                        "<br><strong>Easting:</strong> " +
-                        escapeHTML(point.easting) +
-
-                        "</div>";
-
-                    info_window.setContent(content);
-
-                    info_window.open({
-
-                        map: map,
-
-                        anchor: marker
-
-                    });
-
-                }
-            );
-
-        }
-    );
-
+        });
 
     // ====================================================
     // POLYGON
