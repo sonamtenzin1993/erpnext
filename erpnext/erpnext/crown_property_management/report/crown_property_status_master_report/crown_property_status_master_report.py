@@ -528,7 +528,6 @@ def get_data(filters):
             b.requency AS requency,
             b.rental_status  AS rental_status,
             b.fequency AS fequency,
-            l.land_lessee AS land_lessee,
             l.lesee_cid AS lesee_cid,
             l.lesse_contact_no AS lesse_contact_no,
             l.lessee AS lessee,
