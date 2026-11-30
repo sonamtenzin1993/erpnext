@@ -4,6 +4,11 @@
 frappe.query_reports["Crown Property Status Master Report"] = {
 	filters: [
         {
+            fieldname: "plot_category",
+            label: __("Plot Categroy"),
+            fieldtype: "Data"
+        },
+        {
             fieldname: "plot_status",
             label: __("Plot Status"),
             fieldtype: "Link",
@@ -62,7 +67,8 @@ frappe.query_reports["Crown Property Status Master Report"] = {
             "location_type",
             "ownership_type",
             "plot_status",
-            "thram_no"
+            "thram_no",
+            "plot_category"
         ];
 
         let filters_applied = false;
@@ -128,7 +134,8 @@ frappe.query_reports["Crown Property Status Master Report"] = {
                 "plot_category",
                 "land_type_or_pricient",
                 "plot_status",
-                "thram_no"
+                "thram_no",
+                "plot_category"
             ];
 
             filter_fields.forEach(fieldname => {
@@ -149,7 +156,6 @@ frappe.query_reports["Crown Property Status Master Report"] = {
                     );
 
                 }
-
             });
 
         }, 500);

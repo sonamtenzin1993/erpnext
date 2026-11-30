@@ -430,6 +430,11 @@ def get_data(filters):
     values = {}
     
     # Plot Status
+    if filters.get("plot_category"):
+        conditions.append("cp.plot_category = %(plot_category)s")
+        values["plot_category"] = filters.get("plot_category")
+    
+    # Plot Status
     if filters.get("plot_status"):
         conditions.append("cps.plot_status = %(plot_status)s")
         values["plot_status"] = filters.get("plot_status")
