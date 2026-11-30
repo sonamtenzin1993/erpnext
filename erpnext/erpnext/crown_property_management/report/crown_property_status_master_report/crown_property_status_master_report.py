@@ -185,6 +185,11 @@ def get_columns():
             "fieldname": "thojo_usage",
             "fieldtype": "Data"
         },
+         {
+            "label": "Thojo Area",
+            "fieldname": "thojo_sub_area",
+            "fieldtype": "Data"
+        },
         {
             "label": "Lessee CID",
             "fieldname": "lesee_cid",
@@ -228,6 +233,16 @@ def get_columns():
           {
             "label": "Rental",
             "fieldname": "rental",
+            "fieldtype": "Data"
+        },
+          {
+            "label": "Building Type",
+            "fieldname": "building_type",
+            "fieldtype": "Data"
+        },
+          {
+            "label": "Lease Area",
+            "fieldname": "lease_sub_area",
             "fieldtype": "Data"
         },
           {
@@ -292,6 +307,14 @@ def get_columns():
 def get_data(filters):
     conditions = []
     values = {}
+    # Plot Category
+    if filters.get("plot_category"):
+        conditions.append(
+            "cp.plot_category = %(plot_category)s"
+        )
+        values["plot_category"] = filters.get(
+            "plot_category"
+        )
 
     # Plot Status
     if filters.get("plot_status"):
@@ -374,6 +397,7 @@ def get_data(filters):
             t.thojo_usage AS thojo_usage,
             t.thojo_collector_name AS thojo_collector_name,
             t.thojo_status AS thojo_status,
+            t.thojo_sub_area as thojo_sub_area,
 
             b.rental AS rental,
             b.building_type AS building_type,
@@ -392,6 +416,7 @@ def get_data(filters):
             l.lease_start_date AS lease_start_date,
             l.lease_end_date AS lease_end_date,
             l.frequency AS frequency,
+            l.lease_sub_area,
             fb.field_observation AS field_observation,
             fb.field_observation_date AS field_observation_date
 

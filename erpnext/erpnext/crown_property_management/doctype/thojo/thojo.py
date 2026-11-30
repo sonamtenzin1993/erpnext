@@ -24,6 +24,7 @@ class Thojo(Document):
 		thojo_lessee: DF.Data | None
 		thojo_quantity: DF.Int
 		thojo_status: DF.Link | None
+		thojo_sub_area: DF.Float
 		thojo_unit: DF.Link | None
 		thojo_usage: DF.LongText | None
 	# end: auto-generated types

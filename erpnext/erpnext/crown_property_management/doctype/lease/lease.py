@@ -20,6 +20,7 @@ class Lease(Document):
 		lease_end_date: DF.Date | None
 		lease_start_date: DF.Date | None
 		lease_status: DF.Link | None
+		lease_sub_area: DF.Float
 		lesee_cid: DF.Data | None
 		lesse_contact_no: DF.Data | None
 		lessee: DF.Data | None
