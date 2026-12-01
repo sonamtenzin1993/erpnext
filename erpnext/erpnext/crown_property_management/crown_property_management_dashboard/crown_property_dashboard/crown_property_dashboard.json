@@ -17,6 +17,9 @@
   },
   {
    "card": "Total Revenue"
+  },
+  {
+   "card": "Total Thram"
   }
  ],
  "charts": [
@@ -44,7 +47,7 @@
  "idx": 0,
  "is_default": 0,
  "is_standard": 1,
- "modified": "2026-12-01 11:27:21.908032",
+ "modified": "2026-12-01 12:29:51.454053",
  "modified_by": "Administrator",
  "module": "Crown Property Management",
  "name": "Crown Property Dashboard",
