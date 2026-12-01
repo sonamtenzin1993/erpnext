@@ -1,0 +1,23 @@
+{
+ "creation": "2026-12-01 11:25:24.737619",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Total Dzongkhag",
+ "modified": "2026-12-01 11:25:31.503057",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Total Dzongkhag",
+ "owner": "Administrator",
+ "report_field": "count_value",
+ "report_function": "Sum",
+ "report_name": "Thram By Dzongkhag",
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}

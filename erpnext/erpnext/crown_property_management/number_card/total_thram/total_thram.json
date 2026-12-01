@@ -1,0 +1,23 @@
+{
+ "creation": "2026-12-01 11:16:38.162067",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Total Thram",
+ "modified": "2026-12-01 11:16:44.567514",
+ "modified_by": "Administrator",
+ "module": "Crown Property Management",
+ "name": "Total Thram",
+ "owner": "Administrator",
+ "report_field": "count_value",
+ "report_function": "Sum",
+ "report_name": "Land Detail Based on  Thram No",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}
