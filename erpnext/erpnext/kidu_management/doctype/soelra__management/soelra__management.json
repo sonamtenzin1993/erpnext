@@ -21,6 +21,7 @@
   "disbursement_date",
   "payment_to",
   "payment_interval",
+  "is_residing_in_gensho_tshamkhang",
   "remarks"
  ],
  "fields": [
@@ -137,12 +138,18 @@
    "fieldtype": "Link",
    "label": "Payment Interval",
    "options": "Payment Interval"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_residing_in_gensho_tshamkhang",
+   "fieldtype": "Check",
+   "label": "Is residing in Gensho Tshamkhang"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-10-08 15:23:59.769419",
+ "modified": "2026-12-09 11:14:55.670162",
  "modified_by": "Administrator",
  "module": "Kidu Management",
  "name": "Soelra  Management",

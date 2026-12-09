@@ -23,6 +23,7 @@ class SoelraManagement(Document):
 		disbursement_date: DF.Date
 		dzongkhag: DF.Data | None
 		is_college: DF.Check
+		is_residing_in_gensho_tshamkhang: DF.Check
 		name: DF.Int | None
 		payment_interval: DF.Link | None
 		payment_to: DF.Link
